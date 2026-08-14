@@ -1,137 +1,270 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LoopFruit - Privacy Policy</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 20px;
-            background-color: #f4f4f4;
-            color: #333;
-        }
-        .container {
-            background-color: white;
-            padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-        h1 {
-            color: #2c3e50;
-            border-bottom: 3px solid #3498db;
-            padding-bottom: 10px;
-        }
-        h2 {
-            color: #34495e;
-            margin-top: 30px;
-        }
-        .last-updated {
-            color: #7f8c8d;
-            font-style: italic;
-            margin-bottom: 20px;
-        }
-        ul {
-            margin: 15px 0;
-        }
-        li {
-            margin: 8px 0;
-        }
-        a {
-            color: #3498db;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LoopFruit — Privacy Policy</title>
+<meta name="description" content="Privacy Policy for the LoopFruit mobile game.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg-1:#1A1A2E;
+    --bg-2:#16213E;
+    --bg-3:#0F3460;
+    --red:#E53935;
+    --teal:#2DD4BF;
+    --amber:#FFC107;
+    --purple:#B026FF;
+    --text:#EAEEF8;
+    --muted:#9FB0CE;
+    --card:rgba(255,255,255,.055);
+    --card-line:rgba(255,255,255,.10);
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    padding:0 20px 80px;
+    background:linear-gradient(170deg,var(--bg-1) 0%,var(--bg-2) 45%,var(--bg-3) 100%);
+    background-attachment:fixed;
+    color:var(--text);
+    font-family:'Nunito',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:16px;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  /* ---- hero ---- */
+  header{text-align:center;padding:56px 0 8px;}
+  .fruit{font-size:clamp(1.6rem,7vw,2.2rem);letter-spacing:.18em;display:block;margin-bottom:14px;}
+  .title{
+    font-family:'Luckiest Guy',cursive;
+    font-size:clamp(2.6rem,11vw,4.2rem);
+    line-height:1;
+    letter-spacing:.02em;
+    margin:0;
+    color:#fff;
+    text-shadow:0 0 18px rgba(229,57,53,.75), 0 0 44px rgba(229,57,53,.4);
+  }
+  .subtitle{
+    font-family:'Luckiest Guy',cursive;
+    font-size:clamp(1.05rem,4.4vw,1.5rem);
+    color:var(--muted);
+    margin:14px 0 0;
+    letter-spacing:.03em;
+  }
+  .rainbow{
+    height:6px;border-radius:99px;margin:26px auto 0;max-width:280px;
+    background:linear-gradient(90deg,#FF4081,#FF9800,#FFEB3B,#8BC34A,#2DD4BF,#B026FF);
+    box-shadow:0 0 22px rgba(176,38,255,.45);
+  }
+  .updated{
+    display:inline-block;margin-top:22px;padding:7px 18px;border-radius:99px;
+    background:rgba(255,193,7,.12);border:1px solid rgba(255,193,7,.32);
+    color:var(--amber);font-size:.82rem;font-weight:700;
+    letter-spacing:.04em;text-transform:uppercase;
+  }
+
+  /* ---- cards ---- */
+  section{
+    background:var(--card);
+    border:1px solid var(--card-line);
+    border-radius:20px;
+    padding:26px 26px 22px;
+    margin:20px 0;
+    backdrop-filter:blur(6px);
+  }
+  h2{
+    font-family:'Luckiest Guy',cursive;
+    font-size:1.32rem;
+    letter-spacing:.02em;
+    margin:0 0 14px;
+    color:#fff;
+    display:flex;align-items:center;gap:11px;
+  }
+  h2 .n{
+    flex:none;width:30px;height:30px;border-radius:9px;
+    background:linear-gradient(135deg,var(--teal),var(--purple));
+    color:#0B1020;font-size:.9rem;
+    display:grid;place-items:center;
+    box-shadow:0 3px 12px rgba(45,212,191,.3);
+  }
+  h3{
+    font-size:.95rem;font-weight:700;color:var(--teal);
+    margin:20px 0 5px;letter-spacing:.02em;
+  }
+  p{margin:0 0 12px;color:#D9E1F2;}
+  ul{margin:0 0 12px;padding-left:20px;}
+  li{margin-bottom:8px;color:#D9E1F2;}
+  li::marker{color:var(--teal);}
+  strong{color:#fff;}
+  a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(45,212,191,.35);word-break:break-word;}
+  a:hover{color:#fff;border-bottom-color:#fff;}
+
+  /* platform chips */
+  .chip{
+    display:inline-block;font-size:.68rem;font-weight:700;
+    padding:2px 9px;border-radius:99px;vertical-align:middle;
+    letter-spacing:.05em;text-transform:uppercase;margin-left:6px;
+  }
+  .chip-ios{background:rgba(45,212,191,.16);color:var(--teal);border:1px solid rgba(45,212,191,.4);}
+  .chip-and{background:rgba(139,195,74,.16);color:#A5D65B;border:1px solid rgba(139,195,74,.4);}
+
+  .callout{
+    border-left:3px solid var(--amber);
+    background:rgba(255,193,7,.07);
+    border-radius:0 12px 12px 0;
+    padding:14px 16px;margin:14px 0 4px;
+  }
+  .callout p{margin:0;font-size:.94rem;}
+
+  /* contact */
+  .contact{text-align:center;}
+  .contact a.btn{
+    display:inline-block;margin:6px 6px 0;padding:11px 26px;border-radius:99px;
+    background:linear-gradient(135deg,var(--teal),var(--purple));
+    color:#0B1020;font-weight:700;border:none;
+  }
+  .contact a.btn:hover{color:#fff;}
+
+  footer{text-align:center;color:var(--muted);font-size:.83rem;margin-top:34px;line-height:1.6;}
+
+  @media (max-width:520px){
+    body{padding:0 14px 60px;}
+    section{padding:20px 18px 16px;border-radius:16px;}
+    header{padding:38px 0 4px;}
+  }
+</style>
 </head>
 <body>
-    <div class="container">
-        <h1>Privacy Policy for LoopFruit</h1>
-        <p class="last-updated">Last Updated: April 20, 2026</p>
+<div class="wrap">
 
-        <h2>1. Introduction</h2>
-        <p>
-            LoopFruit ("we", "us", "our" or "App") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and otherwise handle your information when you use our mobile application.
-        </p>
+  <header>
+    <span class="fruit">🍓 🍊 🍇 🍉 🍌</span>
+    <h1 class="title">LOOPFRUIT</h1>
+    <p class="subtitle">Privacy Policy</p>
+    <div class="rainbow"></div>
+    <div class="updated">Last updated: August 14, 2026</div>
+  </header>
 
-        <h2>2. Information We Collect</h2>
-        <p>We collect information in the following ways:</p>
-        <ul>
-            <li><strong>Game Data:</strong> We store your game progress, scores, and achievements locally on your device using device storage (SharedPreferences)</li>
-            <li><strong>Device Information:</strong> We may collect information about your device type, operating system, and app version for crash reporting and improvement purposes</li>
-            <li><strong>Advertising Data:</strong> Google Mobile Ads collects data about your interaction with advertisements for personalization and analytics purposes</li>
-            <li><strong>Usage Data:</strong> We may collect information about how you interact with the App to improve user experience</li>
-        </ul>
+  <section>
+    <h2><span class="n">1</span>Introduction</h2>
+    <p>LoopFruit (“we”, “us”, “our”, or the “App”) is a memory game published for Android and iOS. This policy explains what information the App handles, why, and the choices you have.</p>
+    <p>The App has <strong>no user accounts, no sign-up, and no login</strong>. We do not ask for your name, email address, phone number, or location, and we do not build a profile of you.</p>
+  </section>
 
-        <h2>3. How We Use Your Information</h2>
-        <p>We use the information we collect to:</p>
-        <ul>
-            <li>Maintain and improve the App's functionality and user experience</li>
-            <li>Display personalized advertisements through Google Mobile Ads</li>
-            <li>Analyze app usage patterns to enhance features</li>
-            <li>Detect and prevent technical issues or security problems</li>
-            <li>Comply with legal obligations</li>
-        </ul>
+  <section>
+    <h2><span class="n">2</span>Information We Handle</h2>
 
-        <h2>4. Third-Party Services</h2>
-        <p><strong>Google Mobile Ads:</strong> LoopFruit uses Google Mobile Ads to display advertisements. Google collects and processes data to deliver personalized ads. For more information about Google's data practices, please review Google's Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
-        <p><strong>Google Play Services:</strong> The App uses Google Play Services for various functionalities. Please refer to Google's Privacy Policy for details on how they handle your data.</p>
+    <h3>Game data — stored on your device</h3>
+    <p>Your scores, coins, unlocked themes, achievements, streaks, and settings are saved locally on your device. This data stays on your device unless cloud save is active (see section 5).</p>
 
-        <h2>5. Data Storage and Security</h2>
-        <ul>
-            <li><strong>Local Storage:</strong> Your game data (scores, progress, skins) is stored locally on your device and is not transmitted to external servers</li>
-            <li><strong>Security Measures:</strong> While we implement reasonable security measures, no method of transmission over the internet is 100% secure</li>
-            <li><strong>Data Retention:</strong> Game data persists on your device until you uninstall the App</li>
-        </ul>
+    <h3>Advertising data</h3>
+    <p>The App shows ads through <strong>Google AdMob</strong>. To serve and measure those ads, Google may process your device’s advertising identifier, approximate (non-precise) location derived from your IP address, device and operating system information, and how you interact with the ads shown to you.</p>
 
-        <h2>6. Permissions</h2>
-        <p>LoopFruit may request the following device permissions:</p>
-        <ul>
-            <li><strong>Internet:</strong> To display advertisements and connect to ad networks</li>
-            <li><strong>Storage:</strong> To store game progress and user preferences locally</li>
-            <li><strong>Network State:</strong> To check internet connectivity for ads</li>
-        </ul>
+    <h3>Advertising identifier</h3>
+    <ul>
+      <li><strong>iOS</strong><span class="chip chip-ios">iOS</span> — the Identifier for Advertisers (IDFA) is used <em>only</em> if you grant permission through Apple’s App Tracking Transparency prompt. If you decline, no IDFA is accessed and you receive non-personalized ads.</li>
+      <li><strong>Android</strong><span class="chip chip-and">Android</span> — the Google Advertising ID is used, subject to your device’s ad personalization settings.</li>
+    </ul>
 
-        <h2>7. Children's Privacy</h2>
-        <p>
-            LoopFruit does not knowingly collect personal information from children under the age of 13. If we learn that we have collected personal information from a child under age 13 without parental consent, we will delete such information promptly. If you become aware that a child has provided us with personal information, please contact us immediately.
-        </p>
+    <h3>What we do not collect</h3>
+    <p>We do not operate our own servers or analytics. We do not collect contacts, photos, precise location, microphone, or camera data — the App requests none of those permissions.</p>
+  </section>
 
-        <h2>8. Data Sharing</h2>
-        <p>
-            We do not sell, trade, or rent any personal information to third parties. We only share information with third-party service providers (like Google) as necessary to provide and maintain the App's functionality and display advertisements.
-        </p>
+  <section>
+    <h2><span class="n">3</span>Advertising, Tracking &amp; Your Consent</h2>
 
-        <h2>9. Your Rights and Choices</h2>
-        <ul>
-            <li><strong>Access:</strong> You can access your game data stored locally on your device</li>
-            <li><strong>Deletion:</strong> You can delete your game data by uninstalling the App or clearing app data through your device settings</li>
-            <li><strong>Opt-Out of Personalized Ads:</strong> You can limit ad personalization through your device's advertising preferences</li>
-        </ul>
+    <h3>App Tracking Transparency<span class="chip chip-ios">iOS</span></h3>
+    <p>On first launch, iOS shows a system prompt asking whether LoopFruit may track you across apps and websites. The choice is entirely yours:</p>
+    <ul>
+      <li><strong>Allow</strong> — Google may use the IDFA to show more relevant ads and measure their performance.</li>
+      <li><strong>Ask App Not to Track</strong> — no IDFA is accessed. Ads still appear, but are non-personalized.</li>
+    </ul>
+    <p>You can change this at any time in <strong>Settings → Privacy &amp; Security → Tracking</strong>. Declining does not limit any gameplay feature.</p>
 
-        <h2>10. Changes to This Privacy Policy</h2>
-        <p>
-            We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date of this Privacy Policy. Your continued use of the App following the posting of revised Privacy Policy means that you accept and agree to the changes.
-        </p>
+    <h3>Consent in the EEA, UK and Switzerland</h3>
+    <p>If you are in a region covered by the GDPR, the App presents a Google-certified consent form before ads load, letting you choose between personalized and non-personalized advertising.</p>
 
-        <h2>11. Contact Us</h2>
-        <p>
-            If you have questions about this Privacy Policy or our privacy practices, please contact us:
-        </p>
-        <ul>
-            <li><strong>Email:</strong> salahshadi2005@gmail.com</li>
-            <li><strong>GitHub:</strong> <a href="https://github.com/salahianoo">https://github.com/salahianoo</a></li>
-        </ul>
+    <h3>Ad formats used</h3>
+    <p>Banner ads, occasional full-screen interstitial ads, and optional rewarded ads that you may choose to watch in exchange for an in-game benefit. Rewarded ads are always voluntary.</p>
+  </section>
 
-        <hr>
-        <p style="font-size: 0.9em; color: #7f8c8d;">
-            This Privacy Policy is provided as-is and is intended to comply with the privacy requirements of app stores and privacy regulations. For the most current version, please check the official LoopFruit repository.
-        </p>
+  <section>
+    <h2><span class="n">4</span>Third-Party Services</h2>
+    <p>These providers process data under their own privacy policies:</p>
+    <ul>
+      <li><strong>Google AdMob</strong> — advertising delivery and measurement, on both platforms.<br>
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a> ·
+        <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">How Google uses ad data</a></li>
+      <li><strong>Google Play Games Services</strong><span class="chip chip-and">Android</span> — leaderboards, achievements, and cloud save. Used only on Android, and only while you are signed in to Play Games. This feature is not active in the iOS version of the App.</li>
+    </ul>
+    <div class="callout">
+      <p>We do not sell, rent, or trade your information. Data is shared only with the providers above, strictly to run the features described here.</p>
     </div>
+  </section>
+
+  <section>
+    <h2><span class="n">5</span>Data Storage &amp; Cloud Save</h2>
+
+    <h3>On your device</h3>
+    <p>Game progress is written to your device’s standard app storage. Uninstalling the App, or clearing its data in system settings, removes it.</p>
+
+    <h3>Cloud save<span class="chip chip-and">Android</span></h3>
+    <p>On Android, while you are signed in to Google Play Games, your progress is also synced to Play Games cloud save so it can be restored on another device. This transfers your game statistics — scores, coins, achievements and similar counters — to Google’s servers. It contains no personal information beyond what Play Games already associates with your Google account, and it happens only while you are signed in.</p>
+    <p>To stop it, sign out of Google Play Games or decline the sign-in prompt. The game remains fully playable offline.</p>
+
+    <h3>Security &amp; retention</h3>
+    <p>We apply reasonable safeguards, though no method of storage or transmission is completely secure. Local data persists until you delete it; cloud save data is retained by Google under its own policies and can be removed through your Play Games account settings.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">6</span>Permissions</h2>
+    <ul>
+      <li><strong>Internet &amp; network state</strong> — required to load ads and, on Android, to sync cloud save.</li>
+      <li><strong>Tracking</strong><span class="chip chip-ios">iOS</span> — optional, requested once via the system prompt described in section 3.</li>
+    </ul>
+    <p>No other sensitive permissions are requested. The game is fully playable offline, without ads loading.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">7</span>Children’s Privacy</h2>
+    <p>LoopFruit is a general-audience game and is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided such information, contact us and we will delete it promptly.</p>
+    <p>Because the App serves advertising, we recommend parental supervision for younger players, and that parents review the ad personalization controls described in section 8.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">8</span>Your Rights &amp; Choices</h2>
+    <ul>
+      <li><strong>Limit ad tracking on iOS</strong> — Settings → Privacy &amp; Security → Tracking.</li>
+      <li><strong>Reset or delete your advertising ID on Android</strong> — Settings → Google → Ads.</li>
+      <li><strong>Adjust Google ad personalization</strong> — <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a></li>
+      <li><strong>Delete your local data</strong> — uninstall the App, or clear its storage in system settings.</li>
+      <li><strong>Delete cloud save data</strong><span class="chip chip-and">Android</span> — remove the game from your Play Games profile.</li>
+    </ul>
+    <p>Depending on where you live, you may have additional rights to access, correct, or erase personal data. Since we hold no personal data ourselves, such requests are usually best directed to Google, and we are glad to help you identify the right route.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">9</span>Changes to This Policy</h2>
+    <p>We may update this policy as the App evolves. Material changes will be reflected in the “Last updated” date above, and the current version will always be available at this address. Continuing to use the App after an update means you accept the revised policy.</p>
+  </section>
+
+  <section class="contact">
+    <h2 style="justify-content:center"><span class="n">10</span>Contact Us</h2>
+    <p>Questions about this policy or your data? Get in touch.</p>
+    <a class="btn" href="mailto:salahshadi2005@gmail.com">Email Us</a>
+    <a class="btn" href="https://github.com/salahianoo" target="_blank" rel="noopener">GitHub</a>
+  </section>
+
+  <footer>
+    <div class="rainbow" style="max-width:150px;height:4px;margin-bottom:18px;"></div>
+    © 2026 LoopFruit · Made with 🍓 by Salah<br>
+    This policy applies to the LoopFruit mobile game on Google Play and the Apple App Store.
+  </footer>
+
+</div>
 </body>
 </html>
