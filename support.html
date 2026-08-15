@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LoopFruit — Support</title>
+<meta name="description" content="Help and support for the LoopFruit mobile game.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg-1:#1A1A2E;
+    --bg-2:#16213E;
+    --bg-3:#0F3460;
+    --red:#E53935;
+    --teal:#2DD4BF;
+    --amber:#FFC107;
+    --purple:#B026FF;
+    --text:#EAEEF8;
+    --muted:#9FB0CE;
+    --card:rgba(255,255,255,.055);
+    --card-line:rgba(255,255,255,.10);
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    padding:0 20px 80px;
+    background:linear-gradient(170deg,var(--bg-1) 0%,var(--bg-2) 45%,var(--bg-3) 100%);
+    background-attachment:fixed;
+    color:var(--text);
+    font-family:'Nunito',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:16px;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;}
+
+  /* ---- hero ---- */
+  header{text-align:center;padding:56px 0 8px;}
+  .fruit{font-size:clamp(1.6rem,7vw,2.2rem);letter-spacing:.18em;display:block;margin-bottom:14px;}
+  .title{
+    font-family:'Luckiest Guy',cursive;
+    font-size:clamp(2.6rem,11vw,4.2rem);
+    line-height:1;letter-spacing:.02em;margin:0;color:#fff;
+    text-shadow:0 0 18px rgba(229,57,53,.75), 0 0 44px rgba(229,57,53,.4);
+  }
+  .subtitle{
+    font-family:'Luckiest Guy',cursive;
+    font-size:clamp(1.05rem,4.4vw,1.5rem);
+    color:var(--muted);margin:14px 0 0;letter-spacing:.03em;
+  }
+  .rainbow{
+    height:6px;border-radius:99px;margin:26px auto 0;max-width:280px;
+    background:linear-gradient(90deg,#FF4081,#FF9800,#FFEB3B,#8BC34A,#2DD4BF,#B026FF);
+    box-shadow:0 0 22px rgba(176,38,255,.45);
+  }
+
+  /* ---- contact banner ---- */
+  .contact-hero{
+    background:var(--card);border:1px solid var(--card-line);
+    border-radius:20px;padding:30px 26px;margin:30px 0 20px;
+    text-align:center;backdrop-filter:blur(6px);
+  }
+  .contact-hero h2{
+    font-family:'Luckiest Guy',cursive;font-size:1.3rem;
+    margin:0 0 8px;color:#fff;letter-spacing:.02em;
+  }
+  .contact-hero p{color:var(--muted);margin:0 0 18px;font-size:.95rem;}
+  .mail{
+    display:inline-block;padding:13px 30px;border-radius:99px;
+    background:linear-gradient(135deg,var(--teal),var(--purple));
+    color:#0B1020;font-weight:700;text-decoration:none;
+    font-size:1.02rem;border:none;
+  }
+  .mail:hover{color:#fff;}
+  .reply{display:block;margin-top:14px;font-size:.84rem;color:var(--muted);}
+
+  /* ---- cards ---- */
+  section{
+    background:var(--card);border:1px solid var(--card-line);
+    border-radius:20px;padding:26px 26px 22px;margin:20px 0;
+    backdrop-filter:blur(6px);
+  }
+  h2.sec{
+    font-family:'Luckiest Guy',cursive;font-size:1.32rem;letter-spacing:.02em;
+    margin:0 0 16px;color:#fff;display:flex;align-items:center;gap:11px;
+  }
+  h2.sec .ic{
+    flex:none;width:32px;height:32px;border-radius:10px;
+    background:linear-gradient(135deg,var(--teal),var(--purple));
+    display:grid;place-items:center;font-size:1rem;
+    box-shadow:0 3px 12px rgba(45,212,191,.3);
+  }
+  details{
+    border-bottom:1px solid rgba(255,255,255,.07);
+    padding:12px 0;
+  }
+  details:last-of-type{border-bottom:none;}
+  summary{
+    cursor:pointer;font-weight:700;color:#fff;list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:12px;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{
+    content:"+";color:var(--teal);font-size:1.3rem;font-weight:700;
+    flex:none;line-height:1;transition:transform .18s ease;
+  }
+  details[open] summary::after{content:"−";}
+  details p{margin:10px 0 2px;color:#D9E1F2;font-size:.95rem;}
+  details ul{margin:10px 0 2px;padding-left:20px;}
+  details li{margin-bottom:6px;color:#D9E1F2;font-size:.95rem;}
+  details li::marker{color:var(--teal);}
+
+  .modes li{margin-bottom:10px;color:#D9E1F2;}
+  .modes li::marker{color:var(--amber);}
+  .modes b{color:#fff;}
+  ul.modes{margin:0;padding-left:20px;}
+
+  a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(45,212,191,.35);word-break:break-word;}
+  a:hover{color:#fff;border-bottom-color:#fff;}
+  strong{color:#fff;}
+
+  footer{text-align:center;color:var(--muted);font-size:.83rem;margin-top:34px;line-height:1.8;}
+
+  @media (max-width:520px){
+    body{padding:0 14px 60px;}
+    section,.contact-hero{padding:20px 18px 16px;border-radius:16px;}
+    header{padding:38px 0 4px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="fruit">🍓 🍊 🍇 🍉 🍌</span>
+    <h1 class="title">LOOPFRUIT</h1>
+    <p class="subtitle">Support</p>
+    <div class="rainbow"></div>
+  </header>
+
+  <div class="contact-hero">
+    <h2>Need a hand?</h2>
+    <p>Questions, bugs, or feedback — write to us and a real person will read it.</p>
+    <a class="mail" href="mailto:salahshadi2005@gmail.com?subject=LoopFruit%20Support">salahshadi2005@gmail.com</a>
+    <span class="reply">We usually reply within 2–3 days. Telling us your device model and iOS version helps a lot.</span>
+  </div>
+
+  <section>
+    <h2 class="sec"><span class="ic">🎮</span>How to play</h2>
+    <p>LoopFruit shows you a fruit, then asks whether the next one matches it. That is the whole game — the difficulty comes from how fast, and how far back, you have to remember.</p>
+    <ul class="modes">
+      <li><b>Classic</b> — one fruit, one question. The pure version.</li>
+      <li><b>Blitz</b> — 60 seconds. Wrong answers cost time, not the run.</li>
+      <li><b>Hardcore</b> — starts fast and only gets faster.</li>
+      <li><b>2-Back</b> — compare against the fruit from two steps back.</li>
+      <li><b>Sequence</b> — watch a short sequence, then recall the last fruit.</li>
+      <li><b>Zen</b> — no timer at all. Just memory.</li>
+      <li><b>Endless+</b> — see how far you can actually go.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="sec"><span class="ic">❓</span>Common questions</h2>
+
+    <details>
+      <summary>How do I earn coins?</summary>
+      <p>Coins come from finishing runs — the better your score, the more you earn. The Daily Challenge pays out too, and keeping a daily streak going increases what you collect. You can also double the coins from a run by watching an optional rewarded ad on the Game Over screen.</p>
+    </details>
+
+    <details>
+      <summary>How do I unlock themes and music?</summary>
+      <p>Open the <strong>Shop</strong> from the main menu or your Profile. Themes change the game's colours, music changes the background track. Both are bought with coins you earn by playing — there is nothing to buy with real money.</p>
+    </details>
+
+    <details>
+      <summary>I reinstalled the app and lost my progress</summary>
+      <p>On iPhone, your scores, coins and unlocks are stored on your device only. Deleting the app removes them, and there is currently no way to restore progress afterwards.</p>
+      <p>We know this is frustrating, and cloud save for iPhone is something we would like to add in a future update.</p>
+    </details>
+
+    <details>
+      <summary>Can I play without an internet connection?</summary>
+      <p>Yes. Every mode is fully playable offline. You will not see ads while offline, and your progress still saves normally on your device.</p>
+    </details>
+
+    <details>
+      <summary>Why do I see ads, and can I remove them?</summary>
+      <p>LoopFruit is free, and ads are what pay for it. There is no paid ad-removal option at the moment.</p>
+      <p>The rewarded ads — continue a run, double your coins, double or nothing — are always optional. You only ever see one if you tap the button yourself. There is also a <strong>Remove Ads (this session)</strong> option in your Profile that hides banners until you close the app.</p>
+    </details>
+
+    <details>
+      <summary>How do I stop seeing personalised ads?</summary>
+      <p>Open <strong>Settings → Privacy &amp; Security → Tracking</strong> on your iPhone and turn off tracking for LoopFruit. Ads will still appear, but they will no longer be personalised. Nothing in the game is restricted by this choice.</p>
+    </details>
+
+    <details>
+      <summary>The sound is not working</summary>
+      <p>Check that your iPhone is not on silent, then open <strong>Profile → Music Volume</strong> in the game and confirm it is not muted. If the music still does not play, closing the app fully and reopening it usually clears it.</p>
+    </details>
+
+    <details>
+      <summary>An ad got stuck or the screen froze</summary>
+      <p>Close the app completely — swipe up from the bottom and swipe LoopFruit away — then reopen it. Your progress is saved as you play, so you will not lose anything beyond the run in progress. If it keeps happening, please email us with your device model and iOS version.</p>
+    </details>
+
+    <details>
+      <summary>Are there leaderboards on iPhone?</summary>
+      <p>Not yet. Leaderboards and achievements currently run on Android only. Rather than show buttons that do nothing, we hide them on iPhone until Game Center support is ready. Your achievements and stats still track locally in your Profile.</p>
+    </details>
+
+    <details>
+      <summary>How do I delete my data?</summary>
+      <p>Deleting the app removes everything it stored on your device. We do not run any servers of our own, so there is no account to close and nothing of yours held elsewhere. See the <a href="privacy_policy.html">Privacy Policy</a> for the full detail.</p>
+    </details>
+  </section>
+
+  <section>
+    <h2 class="sec"><span class="ic">🐞</span>Reporting a bug</h2>
+    <p>Bug reports are genuinely welcome. The ones we can fix fastest include:</p>
+    <ul>
+      <li>Your <strong>iPhone model</strong> and <strong>iOS version</strong> (Settings → General → About)</li>
+      <li>Which <strong>game mode</strong> you were playing</li>
+      <li>What you expected, and what happened instead</li>
+      <li>A screenshot or screen recording, if you can capture one</li>
+    </ul>
+    <p style="margin-top:14px">Send it all to <a href="mailto:salahshadi2005@gmail.com?subject=LoopFruit%20Bug%20Report">salahshadi2005@gmail.com</a>.</p>
+  </section>
+
+  <footer>
+    <div class="rainbow" style="max-width:150px;height:4px;margin-bottom:18px;"></div>
+    <a href="privacy_policy.html">Privacy Policy</a> · <a href="mailto:salahshadi2005@gmail.com">Contact</a><br>
+    © 2026 LoopFruit · Made with 🍓 by Salah
+  </footer>
+
+</div>
+</body>
+</html>
